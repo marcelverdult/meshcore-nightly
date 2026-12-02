@@ -27,22 +27,22 @@ These builds track an active development branch. They may be unstable or fail to
 
 ## Latest build
 
-- **Date (UTC):** 2026-12-01 13:10
-- **Upstream:** [`3494fb5`](https://github.com/meshcore-dev/MeshCore/commit/3494fb582842c49c4562108e66db2e75a0647586) on [`dev`](https://github.com/meshcore-dev/MeshCore/tree/dev)
-- **Companion:** [ok](https://github.com/marcelverdult/meshcore-nightly/releases/tag/nightly-companion-20261201)
-- **Repeater:** [ok](https://github.com/marcelverdult/meshcore-nightly/releases/tag/nightly-repeater-20261201)
-- **Room server:** [ok](https://github.com/marcelverdult/meshcore-nightly/releases/tag/nightly-room-server-20261201)
+- **Date (UTC):** 2026-12-02 19:17
+- **Upstream:** [`cb80f56`](https://github.com/meshcore-dev/MeshCore/commit/cb80f565f572d35a223c0ee8ffabf1ac5b6366a4) on [`dev`](https://github.com/meshcore-dev/MeshCore/tree/dev)
+- **Companion:** [ok](https://github.com/marcelverdult/meshcore-nightly/releases/tag/nightly-companion-20261202)
+- **Repeater:** [ok](https://github.com/marcelverdult/meshcore-nightly/releases/tag/nightly-repeater-20261202)
+- **Room server:** [ok](https://github.com/marcelverdult/meshcore-nightly/releases/tag/nightly-room-server-20261202)
 
 ## Recent builds
 
 | Date | Companion | Repeater | Room server |
 |------|-----------|----------|-------------|
+| 2026-12-02 | [ok](https://github.com/marcelverdult/meshcore-nightly/releases/tag/nightly-companion-20261202) | [ok](https://github.com/marcelverdult/meshcore-nightly/releases/tag/nightly-repeater-20261202) | [ok](https://github.com/marcelverdult/meshcore-nightly/releases/tag/nightly-room-server-20261202) |
 | 2026-12-01 | [ok](https://github.com/marcelverdult/meshcore-nightly/releases/tag/nightly-companion-20261201) | [ok](https://github.com/marcelverdult/meshcore-nightly/releases/tag/nightly-repeater-20261201) | [ok](https://github.com/marcelverdult/meshcore-nightly/releases/tag/nightly-room-server-20261201) |
 | 2026-11-30 | [ok](https://github.com/marcelverdult/meshcore-nightly/releases/tag/nightly-companion-20261130) | [ok](https://github.com/marcelverdult/meshcore-nightly/releases/tag/nightly-repeater-20261130) | [ok](https://github.com/marcelverdult/meshcore-nightly/releases/tag/nightly-room-server-20261130) |
-| 2026-11-29 | [ok](https://github.com/marcelverdult/meshcore-nightly/releases/tag/nightly-companion-20261129) | [ok](https://github.com/marcelverdult/meshcore-nightly/releases/tag/nightly-repeater-20261129) | [ok](https://github.com/marcelverdult/meshcore-nightly/releases/tag/nightly-room-server-20261129) |
+| 2026-11-29 | [ok](https://github.com/marcelverdult/meshcore-nightly/releases/tag/nightly-companion-20261129) | failed | failed |
 | 2026-11-28 | [ok](https://github.com/marcelverdult/meshcore-nightly/releases/tag/nightly-companion-20261128) | failed | failed |
 | 2026-11-27 | [ok](https://github.com/marcelverdult/meshcore-nightly/releases/tag/nightly-companion-20261127) | failed | failed |
 | 2026-11-26 | [ok](https://github.com/marcelverdult/meshcore-nightly/releases/tag/nightly-companion-20261126) | failed | failed |
-| 2026-11-25 | [ok](https://github.com/marcelverdult/meshcore-nightly/releases/tag/nightly-companion-20261125) | failed | failed |
 
 <!-- END AUTO -->
