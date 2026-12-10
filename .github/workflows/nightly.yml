@@ -50,7 +50,17 @@ jobs:
           BRANCH_CFG=$(yq -r '.upstream.branch // "dev"' nightly.yml)
           BRANCH="${INPUT_BRANCH:-}"
           [ -z "$BRANCH" ] && BRANCH="$BRANCH_CFG"
-          PRS=$(yq -o=json -I=0 '.extra_prs // []' nightly.yml)
+          PRS_CFG=$(yq -o=json -I=0 '.extra_prs // []' nightly.yml)
+          # Open, non-draft PRs against the upstream branch by each listed author.
+          PRS_AUTHORS='[]'
+          for AUTHOR in $(yq -r '.extra_pr_authors // [] | .[]' nightly.yml); do
+            FOUND=$(gh pr list --repo "$REPO" --author "$AUTHOR" --state open --base "$BRANCH" \
+              --limit 200 --json number,isDraft --jq '[.[] | select(.isDraft | not) | .number]')
+            PRS_AUTHORS=$(jq -nc --argjson a "$PRS_AUTHORS" --argjson b "$FOUND" '$a + $b')
+          done
+          # Explicit list first, then author PRs oldest first; no duplicates.
+          PRS=$(jq -nc --argjson c "$PRS_CFG" --argjson a "$PRS_AUTHORS" \
+            '($a | unique) as $s | reduce ($c + $s)[] as $n ([]; if index([$n]) then . else . + [$n] end)')
           RET=$(yq -r '.retention // 10' nightly.yml)
           ROLES_INPUT="${INPUT_ROLES:-companion,repeater,room-server}"
           ROLES_JSON=$(echo "$ROLES_INPUT" | jq -Rc 'split(",") | map(gsub("^\\s+|\\s+$"; "")) | map(select(length > 0))')

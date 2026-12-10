@@ -13,6 +13,7 @@ Pick the role you need from the [Releases](../../releases) page. Tags follow the
 Edit [`nightly.yml`](nightly.yml) on `main`:
 
 - `extra_prs`: list of upstream PR numbers to merge on top of `dev` before each build. PRs that fail to merge cleanly are skipped and recorded under "Configured PRs" below.
+- `extra_pr_authors`: GitHub users whose open, non-draft upstream PRs against `dev` are merged as well, oldest first, after the `extra_prs` list.
 - `retention`: number of nightly releases to retain per role.
 
 ## Suggesting upstream PRs

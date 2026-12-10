@@ -4,4 +4,8 @@ upstream:
 
 extra_prs:
 
+# Open, non-draft upstream PRs by these GitHub users are merged too.
+extra_pr_authors:
+  - marcelverdult
+
 retention: 3
