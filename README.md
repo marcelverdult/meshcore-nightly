@@ -28,20 +28,19 @@ These builds track an active development branch. They may be unstable or fail to
 
 ## Latest build
 
-- **Date (UTC):** 2026-12-12 13:01
-- **Upstream:** [`28fec76`](https://github.com/meshcore-dev/MeshCore/commit/28fec7631515f3dc384492b7d606aaf94f935ef3) on [`dev`](https://github.com/meshcore-dev/MeshCore/tree/dev)
-- **Companion:** [ok](https://github.com/marcelverdult/meshcore-nightly/releases/tag/nightly-companion-20261212)
-- **Repeater:** [ok](https://github.com/marcelverdult/meshcore-nightly/releases/tag/nightly-repeater-20261212)
-- **Room server:** [ok](https://github.com/marcelverdult/meshcore-nightly/releases/tag/nightly-room-server-20261212)
+- **Date (UTC):** 2026-12-13 10:53
+- **Upstream:** [`f22ac13`](https://github.com/meshcore-dev/MeshCore/commit/f22ac137af2598301bbb6e2d7577ea9dc5c40bba) on [`dev`](https://github.com/meshcore-dev/MeshCore/tree/dev)
+- **Companion:** [ok](https://github.com/marcelverdult/meshcore-nightly/releases/tag/nightly-companion-20261213)
+- **Repeater:** [ok](https://github.com/marcelverdult/meshcore-nightly/releases/tag/nightly-repeater-20261213)
+- **Room server:** [ok](https://github.com/marcelverdult/meshcore-nightly/releases/tag/nightly-room-server-20261213)
 
 ## Recent builds
 
 | Date | Companion | Repeater | Room server |
 |------|-----------|----------|-------------|
+| 2026-12-13 | [ok](https://github.com/marcelverdult/meshcore-nightly/releases/tag/nightly-companion-20261213) | [ok](https://github.com/marcelverdult/meshcore-nightly/releases/tag/nightly-repeater-20261213) | [ok](https://github.com/marcelverdult/meshcore-nightly/releases/tag/nightly-room-server-20261213) |
 | 2026-12-12 | [ok](https://github.com/marcelverdult/meshcore-nightly/releases/tag/nightly-companion-20261212) | [ok](https://github.com/marcelverdult/meshcore-nightly/releases/tag/nightly-repeater-20261212) | [ok](https://github.com/marcelverdult/meshcore-nightly/releases/tag/nightly-room-server-20261212) |
 | 2026-12-11 | [ok](https://github.com/marcelverdult/meshcore-nightly/releases/tag/nightly-companion-20261211) | [ok](https://github.com/marcelverdult/meshcore-nightly/releases/tag/nightly-repeater-20261211) | [ok](https://github.com/marcelverdult/meshcore-nightly/releases/tag/nightly-room-server-20261211) |
-| 2026-12-10 | failed | failed | [ok](https://github.com/marcelverdult/meshcore-nightly/releases/tag/nightly-room-server-20261210) |
-| 2026-12-05 | [ok](https://github.com/marcelverdult/meshcore-nightly/releases/tag/nightly-companion-20261205) | [ok](https://github.com/marcelverdult/meshcore-nightly/releases/tag/nightly-repeater-20261205) | failed |
 
 ## Configured PRs
 
@@ -56,7 +55,7 @@ These builds track an active development branch. They may be unstable or fail to
 - [#3808](https://github.com/meshcore-dev/MeshCore/pull/3808) Score packets at the spreading factor the radio reports — merged
 - [#3809](https://github.com/meshcore-dev/MeshCore/pull/3809) Refuse companion command frames shorter than the fields they read — merged
 - [#3867](https://github.com/meshcore-dev/MeshCore/pull/3867) Drop echoes of own datagrams to a peer that shares our hash — merged
-- [#4067](https://github.com/meshcore-dev/MeshCore/pull/4067) Sensor detection: stop BSEC and INA219 from claiming other chips (#3634) — merged
 - [#4068](https://github.com/meshcore-dev/MeshCore/pull/4068) SX126x: verify the wake-up after SetSleep in resetAGC (fixes 6 s receive stalls) — merged
+- [#4091](https://github.com/meshcore-dev/MeshCore/pull/4091) MeshTracker X1: raise BLE TX power to +8 dBm — merged
 
 <!-- END AUTO -->
